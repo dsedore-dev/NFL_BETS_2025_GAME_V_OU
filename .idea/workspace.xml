@@ -4,20 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5428c22b-464d-4723-849b-422e75a0e52f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/NFL_BETS_2025_GameV_OU.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app_dashboard.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/format_bet_file.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/format_prediction.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/format_team_file.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xgb_training_class.py" afterDir="false" />
-    </list>
+    <list default="true" id="5428c22b-464d-4723-849b-422e75a0e52f" name="Changes" comment="added predicitons, training, dash" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -33,9 +20,21 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;dsedore-dev&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/dsedore-dev/NFL_BETS_2025_GAME_V_OU&quot;,
+    &quot;accountId&quot;: &quot;e93795cd-f95e-4e95-8ac5-dda855cd064a&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="310s9Ct3fry9oHoFA4bWTpRJBB0" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -49,7 +48,7 @@
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/dmsph/PycharmProjects/NFL_2025_V2"
+    "last_opened_file_path": "C:/Users/dmsph/PycharmProjects/NFL_BETS_2025_GameV_OU"
   }
 }]]></component>
   <component name="SharedIndexes">
@@ -68,6 +67,19 @@
       <option name="presentableId" value="Default" />
       <updated>1754672170552</updated>
     </task>
+    <task id="LOCAL-00001" summary="added predicitons, training, dash">
+      <option name="closed" value="true" />
+      <created>1755188167176</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1755188167176</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="added predicitons, training, dash" />
+    <option name="LAST_COMMIT_MESSAGE" value="added predicitons, training, dash" />
   </component>
 </project>
